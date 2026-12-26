@@ -322,6 +322,10 @@ main.container {
 
 .ant-plate[data-interactive='true'] [data-part]:not([data-locked]) { cursor: pointer; }
 
+/* Zones de clic élargies : seul leur contour capte la souris. Sinon leur intérieur, rempli au survol puis vidé quand le
+   survol s'efface, change la cible entre l'appui et le relâchement, et le clic est perdu. */
+.ant-plate [data-part][style^='fill:none;stroke:transparent']:not(.nerv) { pointer-events: stroke; }
+
 .ant-plate [data-part]:not(.nerv)[data-hover]:not([data-locked])[data-state='rest'] { fill: var(--amber-pale) !important; }
 .ant-plate [data-state='sel']:not(.nerv) { fill: var(--amber) !important; }
 .ant-plate [data-state='ok']:not(.nerv) { fill: var(--moss-light) !important; }

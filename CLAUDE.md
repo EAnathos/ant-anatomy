@@ -127,7 +127,8 @@ collisions une fois injectés dans la page.
   d'origine (griffes doublées par-dessus le tarse, zones de clic élargies des éperons et griffes) portent tous
   `data-part="patte"`.
 - Petites structures : un tracé transparent à contour épais (`stroke:transparent`) avec le même
-  `data-part` élargit la zone cliquable.
+  `data-part` élargit la zone cliquable. Son style commence par `fill:none;stroke:transparent` : `global.css` s'en sert pour
+  que seul le contour capte la souris (sinon le remplissage au survol fait perdre le clic).
 - Éléments décoratifs (ombre de fond, croissants noirs des coxas, trait de la joue, détail du propodéum, fémur
   postérieur caché derrière le gastre, bande entre le 1er et le 2e tergite) : pas de `data-part`, `pointer-events="none"`.
 - Noms : au pluriel pour les structures présentes plusieurs fois sur la planche (Fémurs, Tergites…). La validation
@@ -233,7 +234,8 @@ fémur presque horizontal, tibia descendant, tarse étalé vers l'avant ; articl
   arolium. Accolade `data-extent-for="tarse"` du basitarse au prétarse.
 - Deux éperons à l'apex du tibia, sur sa face inférieure, sous le tarse : le grand en lame courbe pectinée (peigne
   sur le bord intérieur), le petit simple. Base enfoncée dans le tibia, éperons et peigne dessinés avant le tarse.
-- Griffes en crochet recourbées vers le bas, arolium entre elles ; zones de clic élargies pour griffes et éperons.
+- Griffes en crochet recourbées vers le bas, arolium entre elles ; zones de clic élargies pour griffes, arolium et éperons.
+  Celles des griffes restent dessinées avant l'arolium, sinon elles le recouvrent.
 - Sur l'ouvrière, toutes les parties des six pattes sont fondues dans `patte` (« Pattes »), qui ouvre cette planche.
 
 ## Charte graphique « planche cyanotype »
