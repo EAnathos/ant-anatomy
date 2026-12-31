@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Atlas anatomique interactif de la fourmi, avec huit planches choisies sur l'accueil : ouvrière de *Neoponera verenae*
+Planches anatomiques interactives de la fourmi, au nombre de huit et choisies sur l'accueil : ouvrière de *Neoponera verenae*
 (vue latérale), puis tête, mandibule, antenne, mésosoma, gastre et patte (vues composites), et enfin aile antérieure de reine
 d'*Odontomachus* sp. Trois modes de jeu :
 **Trouver** (un nom est donné, on clique la structure), **Nommer** (on clique une structure, on tape son nom) et

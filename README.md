@@ -1,4 +1,4 @@
-# Atlas anatomique *Formicidae*
+# Planche anatomique *Formicidae*
 
 Application web pour apprendre l'anatomie externe de la fourmi, structure par structure,
 sur des planches interactives (pas d'anatomie interne : ni muscles, ni organes). Huit planches au choix :

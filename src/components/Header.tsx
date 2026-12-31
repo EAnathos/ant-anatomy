@@ -24,7 +24,7 @@ export function Header({ current, plate, onNavigate }: HeaderProps) {
   return (
     <header className="site-header">
       <button type="button" className="brand" onClick={() => onNavigate('home')}>
-        {LANG === 'en' ? 'Formicidae anatomy atlas' : 'Atlas anatomique Formicidae'}
+        {LANG === 'en' ? 'Formicidae anatomical plate' : 'Planche anatomique Formicidae'}
       </button>
       <div className="site-header__end">
         <nav aria-label={T.modes} className="site-nav">

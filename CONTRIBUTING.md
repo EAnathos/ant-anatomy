@@ -1,6 +1,6 @@
 # Contribuer
 
-Merci de l'intérêt porté à l'Atlas anatomique *Formicidae*. Le projet n'est pas sous licence libre
+Merci de l'intérêt porté à la Planche anatomique *Formicidae*. Le projet n'est pas sous licence libre
 (voir [LICENSE](LICENSE)) : le dépôt sert à développer le site, pas à être réutilisé.
 
 ## Signaler un problème
